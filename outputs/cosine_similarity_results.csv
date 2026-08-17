@@ -1,0 +1,31 @@
+Rank,Document,Similarity,Matching Terms
+1,document_19_information_retrieval.txt,0.422104,"information, ranking, retrieval"
+2,document_29_smart_cities.txt,0.002899,information
+3,document_04_natural_language_processing.txt,0.002183,information
+4,document_22_edge_computing.txt,0.001535,information
+5,document_21_big_data.txt,0.001464,information
+6,document_28_autonomous_vehicles.txt,0.001430,information
+7,document_07_internet_of_things.txt,0.001401,information
+8,document_12_data_science.txt,0.001382,information
+9,document_15_mobile_computing.txt,0.001377,information
+10,document_01_artificial_intelligence.txt,0.001365,information
+11,document_24_augmented_virtual_reality.txt,0.001362,information
+12,document_08_computer_networks.txt,0.001343,information
+13,document_26_bioinformatics.txt,0.001303,information
+14,document_09_cybersecurity.txt,0.001302,information
+15,document_11_database_management.txt,0.001293,information
+16,document_05_computer_vision.txt,0.001264,information
+17,document_30_devops.txt,0.001253,information
+18,document_14_web_development.txt,0.001245,information
+19,document_27_fintech.txt,0.001097,information
+20,document_23_quantum_computing.txt,0.000972,information
+21,document_02_machine_learning.txt,0.000000,
+22,document_03_deep_learning.txt,0.000000,
+23,document_06_robotics.txt,0.000000,
+24,document_10_cloud_computing.txt,0.000000,
+25,document_13_software_engineering.txt,0.000000,
+26,document_16_operating_systems.txt,0.000000,
+27,document_17_distributed_systems.txt,0.000000,
+28,document_18_blockchain.txt,0.000000,
+29,document_20_recommender_systems.txt,0.000000,
+30,document_25_human_computer_interaction.txt,0.000000,

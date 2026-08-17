@@ -1,0 +1,6 @@
+Query: information retrieval ranking
+Maximum Similarity : 0.422104
+Minimum Similarity : 0.000000
+Range              : 0.422104
+Most Relevant Document: document_19_information_retrieval.txt
+Least Relevant Document: document_25_human_computer_interaction.txt

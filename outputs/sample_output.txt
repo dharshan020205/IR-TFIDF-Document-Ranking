@@ -1,0 +1,50 @@
+================================================================================
+TF-IDF INFORMATION RETRIEVAL SYSTEM
+================================================================================
+User Query: machine learning algorithms
+
+Rank  Document                                       Similarity
+-----------------------------------------------------------------
+1     document_02_machine_learning.txt                 0.334218
+2     document_03_deep_learning.txt                    0.186405
+3     document_28_autonomous_vehicles.txt              0.176347
+4     document_01_artificial_intelligence.txt          0.168396
+5     document_12_data_science.txt                     0.136395
+6     document_26_bioinformatics.txt                   0.064275
+7     document_06_robotics.txt                         0.056631
+8     document_27_fintech.txt                          0.054128
+9     document_08_computer_networks.txt                0.033134
+10    document_16_operating_systems.txt                0.029942
+11    document_23_quantum_computing.txt                0.023991
+12    document_04_natural_language_processing.txt      0.000000
+13    document_05_computer_vision.txt                  0.000000
+14    document_07_internet_of_things.txt               0.000000
+15    document_09_cybersecurity.txt                    0.000000
+16    document_10_cloud_computing.txt                  0.000000
+17    document_11_database_management.txt              0.000000
+18    document_13_software_engineering.txt             0.000000
+19    document_14_web_development.txt                  0.000000
+20    document_15_mobile_computing.txt                 0.000000
+21    document_17_distributed_systems.txt              0.000000
+22    document_18_blockchain.txt                       0.000000
+23    document_19_information_retrieval.txt            0.000000
+24    document_20_recommender_systems.txt              0.000000
+25    document_21_big_data.txt                         0.000000
+26    document_22_edge_computing.txt                   0.000000
+27    document_24_augmented_virtual_reality.txt        0.000000
+28    document_25_human_computer_interaction.txt       0.000000
+29    document_29_smart_cities.txt                     0.000000
+30    document_30_devops.txt                           0.000000
+
+MOST RELEVANT DOCUMENT
+document_02_machine_learning.txt | score=0.334218 | matching terms=algorithms, learning, machine
+
+LEAST RELEVANT DOCUMENT
+document_30_devops.txt | score=0.000000
+
+Query: machine learning algorithms
+Maximum Similarity : 0.334218
+Minimum Similarity : 0.000000
+Range              : 0.334218
+Most Relevant Document: document_02_machine_learning.txt
+Least Relevant Document: document_30_devops.txt

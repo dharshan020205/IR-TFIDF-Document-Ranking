@@ -1,0 +1,3 @@
+Title: Edge Computing
+
+Edge computing moves data processing closer to where data is generated rather than sending every operation to a centralized cloud. This approach can reduce latency, network traffic, and dependence on remote services. Edge devices may perform filtering, inference, monitoring, and local decision making before forwarding selected information to cloud platforms. Applications include industrial IoT, autonomous vehicles, smart cameras, healthcare monitoring, and augmented reality. Challenges include limited computing resources, device management, security, software updates, and distributed observability. Edge architectures often work together with cloud systems, creating a continuum between local devices and centralized infrastructure.

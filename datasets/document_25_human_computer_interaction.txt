@@ -1,0 +1,3 @@
+Title: Human Computer Interaction
+
+Human-computer interaction studies how people interact with computing systems and how interfaces can be designed to be useful, accessible, and understandable. User research helps identify goals, tasks, constraints, and pain points. Interface design considers layout, navigation, feedback, consistency, accessibility, and error recovery. Prototypes allow designers to test ideas before implementation. Usability evaluation can measure task completion, efficiency, errors, and user satisfaction. Inclusive design considers users with different abilities, devices, languages, and levels of technical experience. Good HCI connects technical capabilities with human needs and reduces unnecessary complexity in software products.
